@@ -51,7 +51,7 @@ Its limits:
 ## Next decisions
 
 <!-- next:start -->
-As of 2026-11-05. Times in UTC; the indicator shows them with a countdown.
+As of 2026-11-20. Times in UTC; the indicator shows them with a countdown.
 
 | Decision | Time (UTC) | Rate before |
 | --- | --- | --- |
@@ -65,8 +65,8 @@ As of 2026-11-05. Times in UTC; the indicator shows them with a countdown.
 | [BoE December 2026](https://interestratedecision.com/boe/december-2026/?via=tv-decisions) | 2026-12-17 12:00 | 4.00% |
 | [ECB December 2026](https://interestratedecision.com/ecb/december-2026/?via=tv-decisions) | 2026-12-17 13:15 | 2.50% |
 | [BoJ December 2026](https://interestratedecision.com/boj/december-2026/?via=tv-decisions) | 2026-12-18 03:00 (provisional) | 1.25% |
+| [Norges Bank January 2027](https://interestratedecision.com/norges/january-2027/?via=tv-decisions) | 2027-01-21 09:00 | 4.50% |
 | [BoJ January 2027](https://interestratedecision.com/boj/january-2027/?via=tv-decisions) | 2027-01-22 03:00 (provisional) | 1.25% |
-| [BoC January 2027](https://interestratedecision.com/boc/january-2027/?via=tv-decisions) | 2027-01-27 14:45 | 2.50% |
 
 Every date: [the central bank calendar](https://interestratedecision.com/calendar/?via=tv-decisions).
 <!-- next:end -->
