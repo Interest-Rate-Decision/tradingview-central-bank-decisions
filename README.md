@@ -51,12 +51,10 @@ Its limits:
 ## Next decisions
 
 <!-- next:start -->
-As of 2026-12-09. Times in UTC; the indicator shows them with a countdown.
+As of 2026-12-13. Times in UTC; the indicator shows them with a countdown.
 
 | Decision | Time (UTC) | Rate before |
 | --- | --- | --- |
-| [Fed December 2026](https://interestratedecision.com/fed/december-2026/?via=tv-decisions) | 2026-12-09 19:00 | 3.75–4.00% |
-| [SNB December 2026](https://interestratedecision.com/snb/december-2026/?via=tv-decisions) | 2026-12-10 08:30 | 0.00% |
 | [Riksbank December 2026](https://interestratedecision.com/riksbank/december-2026/?via=tv-decisions) | 2026-12-16 08:30 | 2.00% |
 | [Norges Bank December 2026](https://interestratedecision.com/norges/december-2026/?via=tv-decisions) | 2026-12-17 09:00 | 4.50% |
 | [BoE December 2026](https://interestratedecision.com/boe/december-2026/?via=tv-decisions) | 2026-12-17 12:00 | 4.00% |
@@ -65,8 +63,10 @@ As of 2026-12-09. Times in UTC; the indicator shows them with a countdown.
 | [Norges Bank January 2027](https://interestratedecision.com/norges/january-2027/?via=tv-decisions) | 2027-01-21 09:00 | 4.50% |
 | [BoJ January 2027](https://interestratedecision.com/boj/january-2027/?via=tv-decisions) | 2027-01-22 03:00 (provisional) | 1.25% |
 | [BoC January 2027](https://interestratedecision.com/boc/january-2027/?via=tv-decisions) | 2027-01-27 14:45 | 2.75% |
-| [Fed January 2027](https://interestratedecision.com/fed/january-2027/?via=tv-decisions) | 2027-01-27 19:00 | 3.75–4.00% |
+| [Fed January 2027](https://interestratedecision.com/fed/january-2027/?via=tv-decisions) | 2027-01-27 19:00 | 4.00–4.25% |
 | [Riksbank February 2027](https://interestratedecision.com/riksbank/february-2027/?via=tv-decisions) | 2027-02-03 08:30 | 2.00% |
+| [BoE February 2027](https://interestratedecision.com/boe/february-2027/?via=tv-decisions) | 2027-02-04 12:00 | 4.00% |
+| [ECB February 2027](https://interestratedecision.com/ecb/february-2027/?via=tv-decisions) | 2027-02-04 13:15 | 2.50% |
 
 Every date: [the central bank calendar](https://interestratedecision.com/calendar/?via=tv-decisions).
 <!-- next:end -->
