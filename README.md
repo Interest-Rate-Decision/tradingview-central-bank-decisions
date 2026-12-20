@@ -51,22 +51,22 @@ Its limits:
 ## Next decisions
 
 <!-- next:start -->
-As of 2026-12-16. Times in UTC; the indicator shows them with a countdown.
+As of 2026-12-19. Times in UTC; the indicator shows them with a countdown.
 
 | Decision | Time (UTC) | Rate before |
 | --- | --- | --- |
-| [Norges Bank December 2026](https://interestratedecision.com/norges/december-2026/?via=tv-decisions) | 2026-12-17 09:00 | 4.50% |
-| [BoE December 2026](https://interestratedecision.com/boe/december-2026/?via=tv-decisions) | 2026-12-17 12:00 | 4.00% |
-| [ECB December 2026](https://interestratedecision.com/ecb/december-2026/?via=tv-decisions) | 2026-12-17 13:15 | 2.50% |
-| [BoJ December 2026](https://interestratedecision.com/boj/december-2026/?via=tv-decisions) | 2026-12-18 03:00 (provisional) | 1.25% |
 | [Norges Bank January 2027](https://interestratedecision.com/norges/january-2027/?via=tv-decisions) | 2027-01-21 09:00 | 4.50% |
-| [BoJ January 2027](https://interestratedecision.com/boj/january-2027/?via=tv-decisions) | 2027-01-22 03:00 (provisional) | 1.25% |
+| [BoJ January 2027](https://interestratedecision.com/boj/january-2027/?via=tv-decisions) | 2027-01-22 03:00 (provisional) | 1.50% |
 | [BoC January 2027](https://interestratedecision.com/boc/january-2027/?via=tv-decisions) | 2027-01-27 14:45 | 2.75% |
 | [Fed January 2027](https://interestratedecision.com/fed/january-2027/?via=tv-decisions) | 2027-01-27 19:00 | 4.00–4.25% |
 | [Riksbank February 2027](https://interestratedecision.com/riksbank/february-2027/?via=tv-decisions) | 2027-02-03 08:30 | 2.00% |
 | [BoE February 2027](https://interestratedecision.com/boe/february-2027/?via=tv-decisions) | 2027-02-04 12:00 | 4.00% |
-| [ECB February 2027](https://interestratedecision.com/ecb/february-2027/?via=tv-decisions) | 2027-02-04 13:15 | 2.50% |
+| [ECB February 2027](https://interestratedecision.com/ecb/february-2027/?via=tv-decisions) | 2027-02-04 13:15 | 2.75% |
 | [RBA February 2027](https://interestratedecision.com/rba/february-2027/?via=tv-decisions) | 2027-02-09 03:30 | 4.85% |
+| [RBNZ February 2027](https://interestratedecision.com/rbnz/february-2027/?via=tv-decisions) | 2027-02-10 01:00 | 3.00% |
+| [RBNZ March 2027](https://interestratedecision.com/rbnz/march-2027/?via=tv-decisions) | 2027-03-17 01:00 | 3.00% |
+| [BoC March 2027](https://interestratedecision.com/boc/march-2027/?via=tv-decisions) | 2027-03-17 13:45 | 2.75% |
+| [Fed March 2027](https://interestratedecision.com/fed/march-2027/?via=tv-decisions) | 2027-03-17 18:00 | 4.00–4.25% |
 
 Every date: [the central bank calendar](https://interestratedecision.com/calendar/?via=tv-decisions).
 <!-- next:end -->
